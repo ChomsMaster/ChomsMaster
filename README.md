@@ -8,6 +8,7 @@
   <p><strong>DevOps &amp; Platform Engineering · Systems Architecture, Integration &amp; Technical Leadership</strong></p>
   <p>Madrid, Spain · Software and systems engineering since 1998</p>
 
+  <a href="https://es.linkedin.com/in/oscar-manuel-salcedo"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
   <a href="https://github.com/ChomsMaster/oscar-salcedo"><img alt="Engineering Portfolio" src="https://img.shields.io/badge/Engineering_Portfolio-164e63?style=for-the-badge"></a>
   <a href="https://github.com/ChomsMaster/CHOMS-HOMELAB/blob/main/docs/architecture.md"><img alt="Platform Architecture" src="https://img.shields.io/badge/Platform_Architecture-164e63?style=for-the-badge"></a>
   <a href="https://chomsmaster.com/"><img alt="CHOMS Master" src="https://img.shields.io/badge/CHOMS_Master-334155?style=for-the-badge"></a>
